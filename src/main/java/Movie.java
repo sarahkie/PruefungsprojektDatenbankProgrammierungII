@@ -11,7 +11,8 @@ public class Movie {
     private String movieTitle;
     private int rating;
     private String genre;
-    private int lengthMinutes;
+    private int releaseYear;
+    private int durationMinutes;
     private String originalLanguage;
     private boolean isChildrensMovie;
 }
